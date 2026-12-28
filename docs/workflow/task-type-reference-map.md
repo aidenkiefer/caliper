@@ -1,5 +1,11 @@
 # Task Type → Reference Documents Map
 
+## Automatic frontend routing
+
+- **Frontend work:** For UI design, implementation, copy, accessibility or UX review, automatically include `frontend-review` in the ticket and read `docs/workflow/frontend-review/SKILL.md` before work, even if omitted. Count it as one domain skill. Replace optional design packs as needed to stay within budget.
+- This bundled path is relative to the project root and independent of the shared skill library. Prefer it over optional visual packs in UI rows below. Preserve explicit project constraints. Skip it for tasks with no UI impact.
+
+
 **Purpose:** Map common task categories in `quant/` to the exact reference docs, file areas, agent types, and domain skills that should be loaded for efficient agentic work.
 
 **For:** Agents executing tickets and humans writing tickets/specs.

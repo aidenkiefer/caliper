@@ -1,5 +1,11 @@
 # Skill map — Layer 1: Workflow Process Skills
 
+## Automatic frontend routing
+
+- **Frontend work:** For UI design, implementation, copy, accessibility or UX review, automatically include `frontend-review` in the ticket and read `docs/workflow/frontend-review/SKILL.md` before work, even if omitted. Count it as one domain skill. Replace optional design packs as needed to stay within budget.
+- This bundled path is relative to the project root and independent of the shared skill library. Prefer it over optional visual packs in UI rows below. Preserve explicit project constraints. Skip it for tasks with no UI impact.
+
+
 Skills are a **routing layer**, not "load the encyclopedia." The ticket names the exact skill(s) to invoke. Do not load any skills unless the ticket lists them.
 
 **For domain skills and project-specific skills (Layers 2 & 3), see `task-type-reference-map.md`** — the "Skills" column for each task type lists the domain skills to invoke, and the `[PROJECT-SPECIFIC]` section lists project-specific skills and their associated docs.

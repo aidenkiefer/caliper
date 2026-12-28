@@ -259,3 +259,7 @@ Testing and QA are handled by the human. Running builds and tests burns tokens a
 - **What this is:** A quantitative ML trading platform (Caliper/quant) with backtest, execution, risk, and ML safety infrastructure. One rule-based strategy (SMA Crossover) is live; the first ML model is planned for Sprint 7.
 - **Where to look:** `services/` for backend logic, `packages/` for shared schemas and strategies, `apps/dashboard` for the UI, `docs/` (including `docs/plans/`) for design and status.
 - **What to respect:** Risk policy, Strategy and schema contracts, and the existing ML building blocks (confidence gating, SHAP, drift, baselines, HITL) when adding or changing ML-related features.
+
+## Frontend work
+
+- **Frontend work:** For UI design, implementation, copy, accessibility or UX review, automatically include `frontend-review` in the ticket and read `docs/workflow/frontend-review/SKILL.md` before work, even if omitted. Count it as one domain skill. Replace optional design packs as needed to stay within budget.
