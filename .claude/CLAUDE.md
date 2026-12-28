@@ -34,3 +34,5 @@
 - **Design guide:** `docs/design-guidelines.md`
 - **Runbooks:** `docs/runbooks/`
 - **Dashboard:** `apps/dashboard/`
+
+- **Frontend work:** For UI design, implementation, copy, accessibility or UX review, automatically include `frontend-review` in the ticket and read `docs/workflow/frontend-review/SKILL.md` before work, even if omitted. Count it as one domain skill. Replace optional design packs as needed to stay within budget.
